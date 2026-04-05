@@ -1,0 +1,15 @@
+{
+  "name": "@usemodus/core",
+  "version": "0.0.1",
+  "description": "Shared types for the Modus JavaScript SDK.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "echo 'No build step'"
+  }
+}
